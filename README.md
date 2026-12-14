@@ -58,7 +58,7 @@ The automation architecture is based on:
 | Communication | PROFINET |
 | Motion Control | Servo Drive |
 | HMI & Supervision | WinCC – KTP700 Comfort |
-| Simulation | PLCSIM, Factory I/O |
+| Simulation | Maquette WAIA-Robot |
 | Programming Languages | Ladder Logic, Grafcet |
 
 ## 5. Validation and Performance
